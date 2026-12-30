@@ -1,7 +1,21 @@
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+</div>
+
+###
+
+
+
 <h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
 
 ###
 
+
+<div data-importer="image" align="center">
+  <img data-importer="image" height="200" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3am1pMjNlOHNyZ2ZldmwwcDltYmRmYWQzcmIxNXBkOTFpaG96eXh5cCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/NtHHkE5KTf6eCfN2sV/giphy.gif"  />
+</div>
+
+###
 <div data-importer="techs" align="center">
   <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="60" alt="tailwindcss logo"  />
   <img width="12" />
@@ -24,10 +38,7 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=Wismilakslim&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/Wismilakslim/Wismilakslim/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
+
 
 ###
 
