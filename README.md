@@ -50,8 +50,6 @@
 
 ###
 
-<div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTVqZzc0c2R4NmxqNjFjZjE3ZjV2ajVyc2NiMmhnOTlwdnh2eTB5YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Iat0YpUiPlXvIakIoT/giphy.gif"  />
+<div align="center">
+  <img height="200" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWpneHZmemozanMzMzB5c2Q3NHV3Nndra211bzMzOGNuMzZ1ZGppcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Iat0YpUiPlXvIakIoT/giphy.gif" alt="shoegaze" />
 </div>
-
-###
